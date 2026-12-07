@@ -1,0 +1,24 @@
+{
+  "cinema": "Cineworld Wolverhampton",
+  "business_date": "2026-12-07",
+  "movies": [
+    {
+      "title": "Hexed",
+      "time": "16:25"
+    },
+    {
+      "title": "Behemoth!",
+      "time": "16:30"
+    },
+    {
+      "title": "Eetha",
+      "time": "16:40"
+    }
+  ],
+  "capture_times_uk": [
+    "16:15",
+    "16:35",
+    "16:50"
+  ],
+  "capture_rounds": 3
+}
