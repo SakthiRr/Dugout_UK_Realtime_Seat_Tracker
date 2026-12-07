@@ -1,7 +1,6 @@
-
-from config import load_config
-from scheduler import run_schedule
-from cineworld import prepare_tracker
+from .config import load_config
+from .scheduler import run_schedule
+from .cineworld import prepare_tracker
 
 
 def main():
@@ -10,7 +9,6 @@ def main():
     print("=" * 55)
 
     config = load_config()
-
     session, capture_function = prepare_tracker(config)
 
     try:
