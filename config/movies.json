@@ -4,21 +4,19 @@
   "movies": [
     {
       "title": "Hexed",
-      "time": "16:25"
+      "time": "16:25",
+      "capture_times": ["16:15", "16:20", "16:24"]
     },
     {
       "title": "Behemoth!",
-      "time": "16:30"
+      "time": "16:30",
+      "capture_times": ["16:20", "16:25", "16:29"]
     },
     {
       "title": "Eetha",
-      "time": "16:40"
+      "time": "16:40",
+      "capture_times": ["16:30", "16:35", "16:39"]
     }
-  ],
-  "capture_times_uk": [
-    "16:15",
-    "16:35",
-    "16:50"
   ],
   "capture_rounds": 3
 }
